@@ -243,7 +243,10 @@ function App() {
               >
                 WhatsApp Us <span>↗</span>
               </a>
-              <a
+            
+            </div>
+          </article>
+            <a
               className="floating-booking-button"
               href={whatsappHref}
               target="_blank"
@@ -251,8 +254,6 @@ function App() {
             >
               PROCEED TO BOOKING <span>›</span>
             </a>
-            </div>
-          </article>
         </section>
       )}
     </main>
