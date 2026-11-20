@@ -54,8 +54,9 @@ button, a { font: inherit; }
 }
 
 .guidelines-card {
-  width: min(100%, 590px);
-  max-height: calc(100svh - 120px);
+  width: calc(100% - 32px);
+  max-width: 590px;
+  max-height: calc(100svh - 80px);
   overflow-y: auto;
   overscroll-behavior: contain;
   scrollbar-width: thin;
@@ -69,7 +70,11 @@ button, a { font: inherit; }
 }
 
 .guidelines-content {
-  padding-bottom: 35px;
+  padding: 48px 24px 35px;
+  font-size: 13px;
+  line-height: 1.6;
+  width: 100%;
+  overflow-wrap: break-word;  
 }
 .floating-booking-button {
   position: fixed;
@@ -115,8 +120,38 @@ button, a { font: inherit; }
   .rule h2 { font-size: 14px; }
   .rule { margin-bottom: 20px; }
 }
-@media (max-width: 380px) {
-  .guidelines-wrap { padding: 42px 12px 28px; }
-  .guidelines-content { padding: 48px 19px 21px; font-size: 12px; }
-  .rule h2 { font-size: 12px; }
+@media (max-width: 699px) {
+  .guidelines-wrap {
+    padding: 35px 0 28px;
+  }
+
+  .guidelines-card {
+    width: calc(100% - 28px);
+  }
+
+  .guidelines-content {
+    padding: 48px 22px 28px;
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  .intro {
+    margin-right: 0;
+  }
+
+  .rule h2 {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  .rule p {
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  .floating-booking-button {
+    bottom: 20px;
+    width: calc(100% - 48px);
+    max-width: 360px;
+  }
 }
