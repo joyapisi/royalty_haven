@@ -5,7 +5,7 @@ import "./styles.css";
 const LOCATION_URL = "https://goo.gl/maps/QHGAUrWnVhq8rquk8";
 // Replace this with the accommodation's WhatsApp number, including country code, digits only.
 // Example Kenya format: 2547XXXXXXXX
-const WHATSAPP_NUMBER = "254185583155";
+const WHATSAPP_NUMBER = "254184653081";
 
 function BrandMark() {
   return (
@@ -38,7 +38,7 @@ function App() {
 
   const whatsappHref = WHATSAPP_NUMBER
     ? `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Hello Royalty Haven, I would like to make an enquiry.")}`
-    : "https://wa.me/+254715875715?text=Hello%20Royalty%20Haven%2C%20I%20would%20like%20to%20make%20an%20enquiry.";
+    : "https://wa.me/+254184653081?text=Hello%20Royalty%20Haven%2C%20I%20would%20like%20to%20make%20an%20enquiry.";
 
   return (
     <main
